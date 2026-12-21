@@ -1,6 +1,12 @@
-# ScopeLite
+<p align="center">
+  <img src="src/scopelite/assets/scopelite.png" alt="ScopeLite Icon" width="96" />
+</p>
 
-Windows 環境で汎用 USB マイクロスコープ（UVC / PC Cam モード対応）を**完全オフライン・安全・快適**に使用するためのデスクトップビューアアプリケーションです。
+<h1 align="center">ScopeLite</h1>
+
+<p align="center">
+  Windows 環境で汎用 USB マイクロスコープ（UVC / PC Cam モード対応）を<strong>完全オフライン・安全・快適</strong>に使用するためのデスクトップビューアアプリケーションです。
+</p>
 
 付属ユーティリティの不要な通信や権限要求を排除し、ローカル完結で軽快に動作する観察・撮影・測長ツールを目指しています。
 
