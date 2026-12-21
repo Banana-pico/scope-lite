@@ -1,0 +1,64 @@
+ScopeLite Third-Party Licenses
+==============================
+
+ScopeLite itself is licensed under the MIT License (see LICENSE).
+The distributed Windows binaries bundle the following open-source software:
+
+------------------------------------------------------------------------
+1. PySide6 / Qt for Python (Qt 6)
+------------------------------------------------------------------------
+License: GNU Lesser General Public License v3.0 (LGPL-3.0)
+Website: https://www.qt.io/qt-for-python
+Source:  https://code.qt.io/cgit/pyside/pyside-setup.git/
+
+ScopeLite dynamically links to the Qt / PySide6 shared libraries (DLLs)
+inside the application bundle (`_internal/PySide6` and `_internal/shiboken6`)
+without modification. Users may replace these dynamic libraries with
+compatible versions in accordance with the terms of the LGPL v3.0.
+
+Full license text: https://www.gnu.org/licenses/lgpl-3.0.en.html
+
+------------------------------------------------------------------------
+2. OpenCV (opencv-python)
+------------------------------------------------------------------------
+License: Apache License 2.0 (opencv-python wrapper is MIT License)
+Website: https://opencv.org/
+Source:  https://github.com/opencv/opencv
+         https://github.com/opencv/opencv-python
+
+Full license text: https://www.apache.org/licenses/LICENSE-2.0
+
+------------------------------------------------------------------------
+3. NumPy
+------------------------------------------------------------------------
+License: BSD 3-Clause License
+Website: https://numpy.org/
+Source:  https://github.com/numpy/numpy
+
+Copyright (c) 2005-2026, NumPy Developers. All rights reserved.
+
+------------------------------------------------------------------------
+4. python-sounddevice & PortAudio
+------------------------------------------------------------------------
+python-sounddevice: MIT License
+Website: https://python-sounddevice.readthedocs.io/
+Source:  https://github.com/spatialaudio/python-sounddevice
+
+PortAudio: MIT License
+Website: https://www.portaudio.com/
+Copyright (c) 1999-2006 Ross Bencina and Phil Burk.
+
+------------------------------------------------------------------------
+5. Python Standard Runtime
+------------------------------------------------------------------------
+License: Python Software Foundation License Version 2
+Website: https://www.python.org/
+
+------------------------------------------------------------------------
+6. Packaging Tools (Build-time)
+------------------------------------------------------------------------
+- PyInstaller: GPLv2 with Bootloader Exception (allows distributing
+  applications built with PyInstaller under any license)
+  https://pyinstaller.org/
+- Inno Setup: Inno Setup License
+  https://jrsoftware.org/isinfo.php
