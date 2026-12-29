@@ -1,6 +1,6 @@
 ; ScopeLite Windows Installer Script (Inno Setup 6)
 #define MyAppName "ScopeLite"
-#define MyAppVersion "0.5.0"
+#define MyAppVersion "0.5.1"
 #define MyAppPublisher "Banana-pico"
 #define MyAppExeName "ScopeLite.exe"
 

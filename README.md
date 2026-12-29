@@ -18,9 +18,9 @@
 
 ## スクリーンショット
 
-| 拡張ツール（画質調整・測長・スケールバー・注釈描画） | ライトテーマ / 英語 UI |
+| 拡張機能（画質調整・測長・スケールバー・注釈描画） | ライトテーマ / 英語 UI |
 | :---: | :---: |
-| ![ScopeLite 拡張ツール画面](docs/images/screenshot-tools-measure.png) | ![ScopeLite ライトテーマ・英語UI](docs/images/screenshot-light-en.png) |
+| ![ScopeLite 拡張機能画面](docs/images/screenshot-tools-measure.png) | ![ScopeLite ライトテーマ・英語UI](docs/images/screenshot-light-en.png) |
 
 <sub>※ プレビュー内のサンプル顕微鏡映像には Wikimedia Commons の CC0 1.0 素材を使用しています。</sub>
 
