@@ -8,7 +8,21 @@
   Windows 環境で汎用 USB マイクロスコープ（UVC / PC Cam モード対応）を<strong>完全オフライン・安全・快適</strong>に使用するためのデスクトップビューアアプリケーションです。
 </p>
 
+<p align="center">
+  <img src="docs/images/screenshot-main-dark.png" alt="ScopeLite メイン画面（ダークテーマ・日本語）" width="100%" />
+</p>
+
 付属ユーティリティの不要な通信や権限要求を排除し、ローカル完結で軽快に動作する観察・撮影・測長ツールを目指しています。
+
+---
+
+## スクリーンショット
+
+| 拡張ツール（画質調整・測長・スケールバー・注釈描画） | ライトテーマ / 英語 UI |
+| :---: | :---: |
+| ![ScopeLite 拡張ツール画面](docs/images/screenshot-tools-measure.png) | ![ScopeLite ライトテーマ・英語UI](docs/images/screenshot-light-en.png) |
+
+<sub>※ プレビュー内のサンプル顕微鏡映像には Wikimedia Commons の CC0 1.0 素材を使用しています。</sub>
 
 ---
 
